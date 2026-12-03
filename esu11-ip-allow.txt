@@ -83,3 +83,5 @@
 151.101.66.159
 # Dundy County Stratton Smoothwall Proxy
 204.234.184.50
+# MHS Reporting
+104.18.18.5
